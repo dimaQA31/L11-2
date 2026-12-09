@@ -1,0 +1,132 @@
+{
+  "created_at": "2026-12-09T16:45:27.687092+01:00",
+  "generation_commit": "45ad35a69241338bf0a866c4c4ade92c4e512203",
+  "count": 20,
+  "counting_rule": "one record per test function or test method; parameterization counts once",
+  "status": "inventory only; human review not started",
+  "tests": [
+    {
+      "id": "G-01",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_mid_rate_same_currency_is_one",
+      "line": 26
+    },
+    {
+      "id": "G-02",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_mid_rate_formula",
+      "line": 30
+    },
+    {
+      "id": "G-03",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_mid_rate_inverse",
+      "line": 35
+    },
+    {
+      "id": "G-04",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_mid_rate_unknown_currency",
+      "line": 40
+    },
+    {
+      "id": "G-05",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_unknown_tier",
+      "line": 49
+    },
+    {
+      "id": "G-06",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_unknown_currency",
+      "line": 54
+    },
+    {
+      "id": "G-07",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_within_allowance_has_no_spread",
+      "line": 64
+    },
+    {
+      "id": "G-08",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_fields_echo_inputs",
+      "line": 76
+    },
+    {
+      "id": "G-09",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_exactly_at_allowance_boundary_is_within",
+      "line": 84
+    },
+    {
+      "id": "G-10",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_over_allowance_charges_tier_spread",
+      "line": 98
+    },
+    {
+      "id": "G-11",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_override_applies_only_when_over_allowance",
+      "line": 109
+    },
+    {
+      "id": "G-12",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_quote_override_zero_is_respected",
+      "line": 123
+    },
+    {
+      "id": "G-13",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_partial_allowance_charges_only_excess_share",
+      "line": 134
+    },
+    {
+      "id": "G-14",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_partial_allowance_fully_used_equals_full_spread",
+      "line": 145
+    },
+    {
+      "id": "G-15",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_partial_allowance_flag_ignored_when_within",
+      "line": 154
+    },
+    {
+      "id": "G-16",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_partial_allowance_zero_amount_no_division_error",
+      "line": 163
+    },
+    {
+      "id": "G-17",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_as_dict_rounds_floats_and_keeps_strings",
+      "line": 174
+    },
+    {
+      "id": "G-18",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_transfer_fee_formula",
+      "line": 191
+    },
+    {
+      "id": "G-19",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_transfer_fee_zero_amount_is_flat_only",
+      "line": 200
+    },
+    {
+      "id": "G-20",
+      "file": "tests/generated/test_fx_generated.py",
+      "test": "test_transfer_fee_unknown_type",
+      "line": 205
+    }
+  ],
+  "generated_sha256": {
+    "tests/generated/test_fx_generated.py": "ee6cd6a915137cc82b7ddb7e51d208b200320daae8af20e9e32c57f5539711c9"
+  }
+}

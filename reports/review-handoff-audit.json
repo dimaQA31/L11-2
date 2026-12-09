@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-09T16:47:23.566765+01:00",
+  "commit_order": [
+    {
+      "stage": "baseline",
+      "commit": "c9babbf48abc33c103354146bae65f1aaa1cce82",
+      "committed_at": "2026-12-09T16:22:32+01:00"
+    },
+    {
+      "stage": "catalog",
+      "commit": "4f32838aa144ffae1c436c5fb2e0b440cfdde9f5",
+      "committed_at": "2026-12-09T16:39:25+01:00"
+    },
+    {
+      "stage": "prompts",
+      "commit": "2e3baed3a0093c95699243c4f7fe2f517d9096bd",
+      "committed_at": "2026-12-09T16:42:04+01:00"
+    },
+    {
+      "stage": "raw_generation",
+      "commit": "45ad35a69241338bf0a866c4c4ade92c4e512203",
+      "committed_at": "2026-12-09T16:45:27+01:00"
+    }
+  ],
+  "generation_started_at": "2026-12-09T16:44:37.114019+01:00",
+  "generation_finished_at": "2026-12-09T16:45:11.022111+01:00",
+  "model": [
+    "claude-sonnet-5-5"
+  ],
+  "generation_duration_ms": 32388,
+  "generation_cost_usd": 0.0742563,
+  "generated_functions": 20,
+  "generated_pytest_cases": 29,
+  "generated_original_exit_code": 0,
+  "checks": {
+    "baseline_source_unchanged": true,
+    "raw_generated_source_unchanged": true,
+    "required_commits_distinct_and_ordered": true,
+    "generation_after_prerequisite_commits": true,
+    "raw_generation_committed_after_completion": true,
+    "review_inventory_complete": true,
+    "all_human_review_fields_blank": true,
+    "no_mutation_runs": true,
+    "no_rewrites": true,
+    "api_key_absent_from_artifacts": true
+  },
+  "status": "Waiting for the author to personally review/time every generated function and personally write/time any chosen rewrites.",
+  "next_file": "reports/review-log.md"
+}

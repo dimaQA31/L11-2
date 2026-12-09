@@ -1,0 +1,45 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "tests/generated",
+    "-q",
+    "--tb=short",
+    "--cov=app.engines.fx",
+    "--cov-report=term-missing",
+    "--cov-report=json:reports/coverage-generated.json",
+    "--junitxml=reports/generated-original.xml",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "started_at": "2026-12-09T16:45:42.485536+01:00",
+  "finished_at": "2026-12-09T16:45:43.191575+01:00",
+  "exit_code": 0,
+  "python_version": "Python 3.14.5",
+  "raw_generation_commit": "45ad35a69241338bf0a866c4c4ade92c4e512203",
+  "review_status": "Not reviewed; pytest outcomes do not constitute personal review judgments.",
+  "fx_coverage": {
+    "covered_lines": 33,
+    "num_statements": 33,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "percent_statements_covered": 100.0,
+    "percent_statements_covered_display": "100"
+  },
+  "suites": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "29",
+      "time": "0.131",
+      "timestamp": "2026-12-09T16:45:43.015325+01:00",
+      "hostname": "Mac.home"
+    }
+  ],
+  "failing_cases": []
+}

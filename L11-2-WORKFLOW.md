@@ -188,6 +188,16 @@ Codex commits the verification evidence and final report. Documentation added af
 
 ## Current handoff
 
-Preparation and fresh generation can be handled by Codex. The next required personal task is the per-function review in step 5, followed by any rewrites you decide to make. Do not begin that timed review until fresh generated tests and the blank journal exist.
+Preparation and fresh generation are complete. Required commits are baseline `c9babbf` → catalog `4f32838` → criteria/prompt `2e3baed` → raw Sonnet generation `45ad35a`.
+
+- Sonnet produced 20 functions, expanding to 29 cases; all 29 pass on the original module.
+- Manual coverage is 22/33 lines (66.67%); generated coverage is 33/33 (100%) on Python 3.14.5.
+- Actual model: `claude-sonnet-5-5`; CLI: 2.1.336. Generation JSON reports 32,388 ms and $0.0742563 for one attempt.
+- `reports/review-log.md` contains twenty blank records, G-01–G-20. These are inventory entries, not completed reviews.
+- No mutation runs, personal reviews, or rewrites have been performed for this attempt.
+
+**Your next action:** follow step 5. Open `reports/review-log.md` and the generated file, start your timer for G-01, and fill its decision, reason, action, and actual timestamps/minutes yourself. Continue through G-20 and personally write/time any rewrites you choose. Do not edit the generated file or manual baseline.
+
+Then tell Codex: “My review log and personal rewrites are ready for a completeness check.” Codex will continue with checks, commits, mutation runs, report calculations, and the fresh-clone check.
 
 CLI details were checked against the official [CLI reference](https://code.claude.com/docs/en/cli-reference) and [permission rules](https://code.claude.com/docs/en/permissions).
