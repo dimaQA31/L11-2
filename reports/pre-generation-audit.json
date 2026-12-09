@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-12-09T16:42:49.538367+01:00",
+  "repository": "https://github.com/dimaQA31/L11-2.git",
+  "head_at_check": "2e3baed3a0093c95699243c4f7fe2f517d9096bd",
+  "baseline": {
+    "commit": "c9babbf48abc33c103354146bae65f1aaa1cce82",
+    "committed_at": "2026-12-09T16:22:32+01:00",
+    "independence_evidence": "User explicitly confirmed independent authorship and actual start/end times in this chat; Git does not prove authorship.",
+    "recorded_started_at": "2026-12-09T15:47:00+01:00",
+    "recorded_finished_at": "2026-12-09T16:15:00+01:00",
+    "recorded_minutes": 28,
+    "test_functions": 7,
+    "pytest_cases": 11,
+    "report_description_assistance": "Codex supplied theory description and test inventory after baseline writing."
+  },
+  "catalog": {
+    "commit": "4f32838aa144ffae1c436c5fb2e0b440cfdde9f5",
+    "committed_at": "2026-12-09T16:39:25+01:00",
+    "count": 12,
+    "class_counts": {
+      "значення тіру": 3,
+      "межа EUR 1 000": 3,
+      "арифметика": 3,
+      "форма результату": 3
+    },
+    "source": "/Users/dmytrobasiuk/Projects/paypilot-l11-eval/mutants.toml",
+    "source_repository": "https://github.com/dimaQA31/L11.git",
+    "applicable": true,
+    "mutated_python_syntax_valid": true
+  },
+  "prompts": {
+    "commit": "2e3baed3a0093c95699243c4f7fe2f517d9096bd",
+    "committed_at": "2026-12-09T16:42:04+01:00"
+  },
+  "checks": {
+    "distinct_ordered_ancestor_commits": true,
+    "prerequisite_paths_clean": true,
+    "no_generated_tests": true,
+    "app_and_tools_unchanged_from_kit": true
+  },
+  "sha256": {
+    "app/engines/fx.py": "b0a2262dc6b3da959bb9b87cdd9ee3a2f77447b6d4eb04ba78dd206cd88e51b2",
+    "app/engines/policy.py": "a1d17a111bb57181d065cd3f0f388ba62c68ed808c0fb7664090f1a2c11a8f91",
+    "mutants.toml": "6102ef33b802d4ab1e8699eda4c07c884896a09996c38542fd396259078ce718",
+    ".claude/settings.json": "be879d58ad5ac8e33fe3794a8365626e82bf7b52eb78e83b56d0f3311276e62d",
+    "tests/manual/test_fx_manual.py": "68b7654ce03bb7f23bf6240b26d655057dc869d4a3916d34ffd0347e9c0116ae",
+    "prompts/README.md": "650f44b16f7924ec654c143e5bd2d3e47d988136965d4abf0fa41fb126b81bb4",
+    "prompts/generation-prompt.md": "c7092077d5b19799734408a48cceef060239e8b3a793e6440f9fbb32773fe166",
+    "prompts/review-criteria.md": "8673d7d703424e06f91983545558afddd481d796b6e85984f83a82ad869b097b"
+  },
+  "measurement_scope": {
+    "manual": [
+      "tests/manual"
+    ],
+    "generated": [
+      "tests/generated"
+    ],
+    "all": [
+      "tests/manual",
+      "tests/generated"
+    ],
+    "rewritten": "separate validation; not included by kit --set all"
+  },
+  "status": "Prerequisites ready. Fresh generation and personal review not yet performed."
+}
