@@ -10,6 +10,7 @@ action: прийняти як є.
 review_started_at: 17:03
 review_finished_at: 17:05
 review_minutes: 2
+minutes: 2
 ```
 
 
@@ -186,7 +187,7 @@ reason: Очікуваний spread_pct читається з policy.FX_SPREAD_P
 action: відхилити; оригінал збережено
 review_started_at: 17:19
 review_finished_at: 17:20
-review_minutes: 
+review_minutes: 1
 rewrite_id: 
 rewrite_started_at: 
 rewrite_finished_at: 
@@ -246,7 +247,7 @@ reason: Для partial_allowance=True тест очікує числову су�
 action: відхилити; оригінал збережено, переписування не виконано.
 review_started_at: 17:23
 review_finished_at: 17:24
-review_minutes: 
+review_minutes: 1
 rewrite_id: 
 rewrite_started_at: 
 rewrite_finished_at: 
@@ -266,7 +267,7 @@ reason: Перевіряє властивість: за вже вичерпан�
 action: прийняти як є; згенерований файл не змінено.
 review_started_at: 17:24
 review_finished_at: 17:25
-review_minutes: 
+review_minutes: 1
 rewrite_id: 
 rewrite_started_at: 
 rewrite_finished_at: 
@@ -286,7 +287,7 @@ reason: Перевіряє новий сценарій partial_allowance=True д
 action: прийняти як є; згенерований файл не змінено.
 review_started_at: 17:26
 review_finished_at: 17:27
-review_minutes: 
+review_minutes: 1
 rewrite_id: 
 rewrite_started_at: 
 rewrite_finished_at: 
@@ -306,7 +307,7 @@ reason: Для нульової суми, вичерпаного ліміту й
 action: прийняти як є; згенерований файл не змінено.
 review_started_at: 17:27
 review_finished_at: 17:28
-review_minutes: 
+review_minutes: 1
 rewrite_id: 
 rewrite_started_at: 
 rewrite_finished_at: 
@@ -326,7 +327,7 @@ reason: Створює FxQuote з явно заданими значеннями
 action: прийняти як є; згенерований файл не змінено.
 review_started_at: 17:28
 review_finished_at: 17:30
-review_minutes: 
+review_minutes: 2
 rewrite_id: 
 rewrite_started_at: 
 rewrite_finished_at: 
@@ -346,7 +347,7 @@ reason: Очікуваний словник transfer_fee побудовано з
 action: Оригінал G-18 залишено rejected і збережено без змін; Codex на прохання автора переписав його як R-02 у tests/rewritten/test_fx_rewritten.py (AI-assisted).
 review_started_at: 17:30
 review_finished_at: 17:32
-review_minutes: 1
+review_minutes: 2
 rewrite_id: R-02
 rewrite_author: Codex (AI-assisted)
 rewrite_reason: Збережено числову перевірку transfer_fee для EUR 250, але для internal / sepa / swift / card явно задано фіксовану частину, відсоток і кінцеву комісію з вимог. Очікувані підсумки — 0.0 / 0.35 / 15.75 / 3.0 EUR. Перевіряється весь словник; очікування не читаються з policy й не обчислюються з результату функції.

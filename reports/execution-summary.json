@@ -1,0 +1,75 @@
+{
+  "candidate_commit": "91471422a885830b268aac1955bd66fcb9c3cf0c",
+  "runs": [
+    {
+      "label": "original-all-tests",
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "tests/manual",
+        "tests/generated",
+        "tests/rewritten",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml=reports/original-all-tests.xml"
+      ],
+      "started_at": "2026-12-09T17:53:54.051972+01:00",
+      "finished_at": "2026-12-09T17:53:54.383111+01:00",
+      "exit_code": 0,
+      "log": "reports/original-all-tests.log"
+    },
+    {
+      "label": "mutants-check",
+      "command": [
+        ".venv/bin/python",
+        "tools/run_mutants.py",
+        "--check"
+      ],
+      "started_at": "2026-12-09T17:53:54.383345+01:00",
+      "finished_at": "2026-12-09T17:53:54.502768+01:00",
+      "exit_code": 0,
+      "log": "reports/mutants-check.log"
+    },
+    {
+      "label": "mutants-manual",
+      "command": [
+        ".venv/bin/python",
+        "tools/run_mutants.py",
+        "--set",
+        "manual"
+      ],
+      "started_at": "2026-12-09T17:53:54.502950+01:00",
+      "finished_at": "2026-12-09T17:53:57.265867+01:00",
+      "exit_code": 0,
+      "log": "reports/mutants-manual.log"
+    },
+    {
+      "label": "mutants-generated",
+      "command": [
+        ".venv/bin/python",
+        "tools/run_mutants.py",
+        "--set",
+        "generated"
+      ],
+      "started_at": "2026-12-09T17:53:57.266084+01:00",
+      "finished_at": "2026-12-09T17:54:00.161412+01:00",
+      "exit_code": 0,
+      "log": "reports/mutants-generated.log"
+    },
+    {
+      "label": "mutants-all",
+      "command": [
+        ".venv/bin/python",
+        "tools/run_mutants.py",
+        "--set",
+        "all"
+      ],
+      "started_at": "2026-12-09T17:54:00.161659+01:00",
+      "finished_at": "2026-12-09T17:54:03.264193+01:00",
+      "exit_code": 0,
+      "log": "reports/mutants-all.log"
+    }
+  ]
+}

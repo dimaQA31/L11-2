@@ -1,0 +1,15 @@
+{
+  "source_review_commit": "91471422a885830b268aac1955bd66fcb9c3cf0c",
+  "baseline_human_writing_minutes_as_reported": 28,
+  "review_minutes_as_reported": 24,
+  "ai_assisted_rewrite_session_minutes_as_reported": 2,
+  "assisted_workflow_recorded_human_minutes": 26,
+  "difference_minutes": 2,
+  "difference_percent_of_baseline": 7.142857142857142,
+  "sonnet_generation_attempts": 1,
+  "sonnet_generation_duration_ms": 32388,
+  "sonnet_generation_minutes": 0.5398,
+  "sonnet_generation_usd": 0.0742563,
+  "independent_human_rewrites_confirmed": 0,
+  "ai_assisted_rewrites": 2
+}

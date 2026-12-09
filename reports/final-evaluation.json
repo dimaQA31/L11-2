@@ -1,0 +1,135 @@
+{
+  "created_at": "2026-12-09T17:59:52.679314+01:00",
+  "tested_candidate_commit": "91471422a885830b268aac1955bd66fcb9c3cf0c",
+  "catalog_commit": "4f32838aa144ffae1c436c5fb2e0b440cfdde9f5",
+  "mutation_results": {
+    "manual": {
+      "report": "reports/mutants-manual-20261209-165354Z.json",
+      "killed": 9,
+      "total": 12,
+      "score_percent": 75.0,
+      "by_class": {
+        "значення тіру": {
+          "total": 3,
+          "killed": 3
+        },
+        "межа EUR 1 000": {
+          "total": 3,
+          "killed": 3
+        },
+        "арифметика": {
+          "total": 3,
+          "killed": 3
+        },
+        "форма результату": {
+          "total": 3,
+          "killed": 0
+        }
+      },
+      "survived": [
+        "D-01",
+        "D-02",
+        "D-03"
+      ],
+      "paths": [
+        "tests/manual"
+      ]
+    },
+    "generated": {
+      "report": "reports/mutants-generated-20261209-165357Z.json",
+      "killed": 8,
+      "total": 12,
+      "score_percent": 66.66666666666666,
+      "by_class": {
+        "значення тіру": {
+          "total": 3,
+          "killed": 0
+        },
+        "межа EUR 1 000": {
+          "total": 3,
+          "killed": 2
+        },
+        "арифметика": {
+          "total": 3,
+          "killed": 3
+        },
+        "форма результату": {
+          "total": 3,
+          "killed": 3
+        }
+      },
+      "survived": [
+        "A-01",
+        "A-02",
+        "A-03",
+        "B-03"
+      ],
+      "paths": [
+        "tests/generated"
+      ]
+    },
+    "all": {
+      "report": "reports/mutants-all-20261209-165400Z.json",
+      "killed": 12,
+      "total": 12,
+      "score_percent": 100.0,
+      "by_class": {
+        "значення тіру": {
+          "total": 3,
+          "killed": 3
+        },
+        "межа EUR 1 000": {
+          "total": 3,
+          "killed": 3
+        },
+        "арифметика": {
+          "total": 3,
+          "killed": 3
+        },
+        "форма результату": {
+          "total": 3,
+          "killed": 3
+        }
+      },
+      "survived": [],
+      "paths": [
+        "tests/manual",
+        "tests/generated"
+      ]
+    }
+  },
+  "review": {
+    "accepted": 13,
+    "rejected": 7,
+    "rejected_percent": 35,
+    "review_minutes": 24,
+    "ai_assisted_rewrites": 2,
+    "independent_human_rewrites_confirmed": 0,
+    "rewrite_session_minutes_as_recorded": 2
+  },
+  "coverage": {
+    "manual": {
+      "covered_lines": 22,
+      "num_statements": 33,
+      "percent_covered": 66.66666666666667,
+      "percent_covered_display": "67",
+      "missing_lines": 11,
+      "excluded_lines": 0,
+      "percent_statements_covered": 66.66666666666667,
+      "percent_statements_covered_display": "67"
+    },
+    "generated": {
+      "covered_lines": 33,
+      "num_statements": 33,
+      "percent_covered": 100.0,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100"
+    }
+  },
+  "fresh_remote_clone": "passed",
+  "report": "ai-adoption-impact-report.md",
+  "generic_template": "ai-adoption-impact-report.generic.md"
+}

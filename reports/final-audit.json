@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-09T18:01:38.679095+01:00",
+  "head_unchanged": "91471422a885830b268aac1955bd66fcb9c3cf0c",
+  "checks": {
+    "executable_inputs_identical_to_fresh_clone_candidate": true,
+    "baseline_raw_generation_catalog_and_prompts_frozen": true,
+    "required_commit_order_valid": true,
+    "review_inventory_durations_and_links_consistent": true,
+    "original_47_test_cases_passed": true,
+    "fresh_remote_clone_new_venv_tests_and_mutations_passed": true,
+    "same_12_mutants_after_review_commit_scores_9_8_12": true,
+    "report_complete_and_generic_template_has_no_system_specific_content": true,
+    "report_local_links_resolve": true,
+    "workflow_document_untracked_and_ignored": true,
+    "no_anthropic_api_key_literal_in_report_artifacts": true,
+    "no_new_commits_and_no_staged_changes": true
+  }
+}

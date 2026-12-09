@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-09T17:55:36.328684+01:00",
+  "source_review_commit": "91471422a885830b268aac1955bd66fcb9c3cf0c",
+  "source": "reports/review-log.md",
+  "functions": 20,
+  "accepted": 13,
+  "rejected": 7,
+  "review_minutes": "24",
+  "rewrite_minutes_as_recorded": "2",
+  "total_recorded_minutes": "26",
+  "human_review_completion": "User stated review is done",
+  "rewrite_authorship": {
+    "R-01": "Codex (AI-assisted)",
+    "R-02": "Codex (AI-assisted)"
+  },
+  "independently_written_human_rewrites_confirmed": 0,
+  "duration_normalizations": [
+    {
+      "id": "G-01",
+      "field": "minutes",
+      "before": null,
+      "after": "2",
+      "basis": "Sum of already recorded review duration and rewrite duration; no new measurement."
+    },
+    {
+      "id": "G-10",
+      "field": "review_minutes",
+      "before": "",
+      "after": "1",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    },
+    {
+      "id": "G-13",
+      "field": "review_minutes",
+      "before": "",
+      "after": "1",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    },
+    {
+      "id": "G-14",
+      "field": "review_minutes",
+      "before": "",
+      "after": "1",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    },
+    {
+      "id": "G-15",
+      "field": "review_minutes",
+      "before": "",
+      "after": "1",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    },
+    {
+      "id": "G-16",
+      "field": "review_minutes",
+      "before": "",
+      "after": "1",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    },
+    {
+      "id": "G-17",
+      "field": "review_minutes",
+      "before": "",
+      "after": "2",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    },
+    {
+      "id": "G-18",
+      "field": "review_minutes",
+      "before": "1",
+      "after": "2",
+      "basis": "Existing start/end interval, corroborated by existing total minutes minus rewrite minutes."
+    }
+  ],
+  "time_endpoints_changed": false,
+  "new_timing_measurements_invented": false,
+  "checks": {
+    "all_original_generated_functions_have_records": true,
+    "accepted_plus_rejected_equals_generated": true,
+    "rewrites_belong_to_rejected_originals": true,
+    "duration_sums_match": true
+  }
+}
