@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/dmytrobasiuk/Projects/L11-2
+configfile: pytest.ini
+plugins: cov-7.1.0
+collected 11 items
+
+tests/manual/test_fx_manual.py ...........                               [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.14.5-final-0 _______________
+
+Name                Stmts   Miss  Cover   Missing
+-------------------------------------------------
+app/engines/fx.py      33     11    67%   23, 30, 50-53, 67-71
+-------------------------------------------------
+TOTAL                  33     11    67%
+Coverage JSON written to file reports/coverage-manual.json
+============================== 11 passed in 0.04s ==============================

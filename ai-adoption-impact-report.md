@@ -142,7 +142,7 @@
 
 | Набір | Команда | Рядкове покриття `app/engines/fx.py` |
 | --- | --- | --- |
-| Ручний | `pytest tests/manual --cov=app.engines.fx` | <…> % |
+| Ручний | `pytest tests/manual --cov=app.engines.fx` | 66.67 % (`reports/coverage-manual.json`, Python 3.14.5) |
 | Згенерований | `pytest tests/generated --cov=app.engines.fx` | <…> % |
 
 ---

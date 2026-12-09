@@ -1,0 +1,29 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "tests/manual",
+    "--cov=app.engines.fx",
+    "--cov-report=term-missing",
+    "--cov-report=json:reports/coverage-manual.json",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "started_at": "2026-12-09T16:44:13.729229+01:00",
+  "finished_at": "2026-12-09T16:44:14.492323+01:00",
+  "exit_code": 0,
+  "python_version": "Python 3.14.5",
+  "head": "ddb25f0c7dc7fc3e6097ed6be92996b82e1b550a",
+  "baseline_commit": "c9babbf48abc33c103354146bae65f1aaa1cce82",
+  "fx_coverage": {
+    "covered_lines": 22,
+    "num_statements": 33,
+    "percent_covered": 66.66666666666667,
+    "percent_covered_display": "67",
+    "missing_lines": 11,
+    "excluded_lines": 0,
+    "percent_statements_covered": 66.66666666666667,
+    "percent_statements_covered_display": "67"
+  }
+}
